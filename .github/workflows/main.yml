@@ -18,7 +18,7 @@ jobs:
           cp "$(ls index*.html | head -n 1)" app/src/main/assets/www/index.html
           cp "$(ls games*.js | head -n 1)" app/src/main/assets/www/games.js
           cp "$(ls online*.js | head -n 1)" app/src/main/assets/www/online.js
-          cp "$(ls ic_launcher*.png | head -n 1)" app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+          cp "$(ls *.png | head -n 1)" app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
           sed -i 's/<application/<application android:icon="@mipmap\/ic_launcher" android:roundIcon="@mipmap\/ic_launcher"/' app/src/main/AndroidManifest.xml
       - uses: actions/setup-java@v4
         with:
